@@ -1,3 +1,18 @@
+- title: "Geometric Memory Thresholds and Hidden Bias in Learning Equilibrium States"
+  journal: "arXiv preprint"
+  year: 2026
+  authors: ["Tae-Geun Kim-Morgen", "Lingxiao Wang", "Guo-Liang Ma"]
+  tags: ["Statistical Mechanics", "Machine Learning", "Neural Sampling"]
+  arxiv: "2612.40083"
+  abstract: "Autoregressive neural samplers learn equilibrium states by mapping spatial interactions onto a sequence of conditional probabilities. When each conditional depends only on the r most recently generated spins, the generation order determines whether exact representation is possible. We prove that, for finite-state systems with finite energies, an exact reach-r representation exists if and only if r ≥ R(π), where R(π) is the longest bond span in generation order π, with a direct extension to many-body interactions. For a fixed interaction graph, this geometric memory threshold is identical at every finite positive temperature, independent of the correlation length."
+  bibtex: |
+    @article{kimmorgen2026geometric,
+      title={Geometric Memory Thresholds and Hidden Bias in Learning Equilibrium States},
+      author={Kim-Morgen, Tae-Geun and Wang, Lingxiao and Ma, Guo-Liang},
+      journal={arXiv preprint arXiv:2612.40083},
+      year={2026}
+    }
+
 - title: "Peroxide: A Batteries-Included Numerical Computing Library for Rust"
   journal: "J. Open Source Softw."
   year: 2026

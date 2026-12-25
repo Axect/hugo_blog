@@ -2,6 +2,6 @@
 {{- $cofirst := .cofirst | default slice -}}
 {{- range $i, $a := .authors -}}
 {{- if $i }}, {{ end -}}
-{{- if eq $a "Tae-Geun Kim" }}<strong>{{ $a }}</strong>{{ else }}{{ $a }}{{ end -}}
+{{- if eq $a hugo.Data.profile.name "Tae-Geun Kim" }}<strong>{{ $a }}</strong>{{ else }}{{ $a }}{{ end -}}
 {{- if in $cofirst $a }}<sup>*</sup>{{ end -}}
 {{- end -}}
