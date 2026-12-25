@@ -71,7 +71,7 @@
 
   <!-- Recent Publications -->
   <div class="section-title" style="margin-top: 2.5rem;">Recent Publications</div>
-  <div class="card-list">
+  <div class="card-list academic-cards">
     {{ range first 3 $pubs }}
     <div class="card" onclick="this.querySelector('.card-expand').classList.toggle('open')">
       <div class="card-top">
@@ -99,7 +99,7 @@
 
   <!-- Recent Talks -->
   <div class="section-title" style="margin-top: 2.5rem;">Recent Talks</div>
-  <div class="card-list">
+  <div class="card-list academic-cards">
     {{ range first 4 $talks }}
     <div class="card card-static">
       <div class="card-top">

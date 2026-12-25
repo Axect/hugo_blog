@@ -14,7 +14,7 @@
 
     <!-- Publications Tab -->
     <div id="publications" class="tab-content active">
-      <div class="card-list">
+      <div class="card-list academic-cards">
         {{ range $pubs }}
         <div class="card" onclick="this.querySelector('.card-expand').classList.toggle('open')">
           <div class="card-top">
@@ -43,7 +43,7 @@
 
     <!-- Presentations Tab -->
     <div id="presentations" class="tab-content">
-      <div class="card-list">
+      <div class="card-list academic-cards">
         {{ range $talks }}
         <div class="card"{{ if or .slides .award }} onclick="this.querySelector('.card-expand').classList.toggle('open')"{{ end }}>
           <div class="card-top">
