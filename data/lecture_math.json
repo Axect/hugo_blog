@@ -1,0 +1,322 @@
+{
+  "magnetization": {
+    "tex": "m=\\frac{1}{N}\\sum_{i=1}^{N}\\sigma_i,\\qquad\\sigma_i\\in\\{-1,+1\\}",
+    "width": 14.514,
+    "height": 2.915
+  },
+  "score": {
+    "tex": "\\boldsymbol{\\sigma}\\sim q_\\theta,\\qquad\\beta H(\\boldsymbol{\\sigma})+\\ln q_\\theta(\\boldsymbol{\\sigma})",
+    "width": 12.911,
+    "height": 1.0
+  },
+  "variational": {
+    "tex": "\\begin{aligned}\\mathcal L_\\beta(\\theta)&=\\mathbb E_{q_\\theta}\\bigl[\\beta H+\\ln q_\\theta\\bigr]\\\\&=\\beta\\langle H\\rangle_{q_\\theta}-S(q_\\theta),\\\\ S(q_\\theta)&=-\\mathbb E_{q_\\theta}[\\ln q_\\theta].\\end{aligned}",
+    "width": 10.71,
+    "height": 4.136
+  },
+  "reverse": {
+    "tex": "\\begin{aligned}D_{\\rm KL}(q_\\theta\\Vert p_\\beta)&=\\mathbb E_{q_\\theta}\\!\\left[\\ln\\frac{q_\\theta}{p_\\beta}\\right]\\\\&=\\mathbb E_{q_\\theta}[\\ln q_\\theta+\\beta H]+\\ln Z_\\beta\\\\&={\\color{brick}\\mathcal L_\\beta(\\theta)+\\ln Z_\\beta}\\geq 0.\\end{aligned}",
+    "width": 16.541,
+    "height": 5.448
+  },
+  "window": {
+    "tex": "W_t(r)=\\{\\max(1,t-r),\\ldots,t-1\\}",
+    "width": 14.709,
+    "height": 1.0
+  },
+  "boltzmann": {
+    "tex": "p(\\boldsymbol{\\sigma})=\\frac{e^{-\\beta H(\\boldsymbol{\\sigma})}}{Z},\\qquad \\beta=\\frac{1}{k_{\\mathrm B}T}",
+    "width": 13.507,
+    "height": 2.4
+  },
+  "ising": {
+    "tex": "H(\\boldsymbol{\\sigma})=-J\\sum_{\\{i,j\\}\\in\\mathcal B}\\sigma_i\\sigma_j,\\qquad J>0",
+    "width": 15.049,
+    "height": 2.367
+  },
+  "local": {
+    "tex": "H_i(s)=-J\\,s\\underbrace{\\sum_{j\\sim i}\\sigma_j}_{h_i},\\quad s=\\pm1",
+    "width": 12.982,
+    "height": 3.844
+  },
+  "heat": {
+    "tex": "p_i(+1\\mid h_i)=\\frac{e^{\\beta Jh_i}}{e^{\\beta Jh_i}+e^{-\\beta Jh_i}}",
+    "width": 12.563,
+    "height": 2.302
+  },
+  "row-max": {
+    "tex": "R(\\pi)=\\max\\{1,1,1,3\\}=3",
+    "width": 11.427,
+    "height": 1.0
+  },
+  "fold-max": {
+    "tex": "R(\\pi)=\\max\\{2,1,2,1\\}=2",
+    "width": 11.419,
+    "height": 1.0
+  },
+  "order": {
+    "tex": "\\pi\\colon\\Lambda\\longrightarrow\\{1,\\ldots,N\\},\\qquad t=\\pi(x),\\quad x_t=\\pi^{-1}(t)",
+    "width": 21.31,
+    "height": 1.128
+  },
+  "product": {
+    "tex": "p(\\boldsymbol{\\sigma})=\\prod_{t=1}^{N}p\\bigl(\\sigma_{x_t}\\mid\\sigma_{x_1},\\ldots,\\sigma_{x_{t-1}}\\bigr)",
+    "width": 14.332,
+    "height": 2.903
+  },
+  "spatial": {
+    "tex": "\\begin{aligned}p(\\sigma_3\\mid {\\color{gray}\\sigma_1},\\sigma_2,\\sigma_4)&=p(\\sigma_3\\mid\\sigma_2,\\sigma_4)\\\\&\\propto e^{K\\sigma_3(\\sigma_2+\\sigma_4)}\\end{aligned}",
+    "width": 13.967,
+    "height": 2.459
+  },
+  "sequential": {
+    "tex": "\\begin{aligned}p(\\sigma_3\\mid {\\color{brick}\\sigma_1},\\sigma_2)&\\propto e^{K\\sigma_2\\sigma_3}\\!\\sum_{\\sigma_4=\\pm1}e^{K\\sigma_4({\\color{brick}\\sigma_1}+\\sigma_3)}\\\\&=e^{K\\sigma_2\\sigma_3}\\,2\\cosh\\!\\bigl[K({\\color{brick}\\sigma_1}+\\sigma_3)\\bigr]\\end{aligned}",
+    "width": 18.08,
+    "height": 3.958
+  },
+  "induced": {
+    "tex": "\\begin{aligned}p(\\sigma_3\\mid\\sigma_1,\\sigma_2)&\\propto e^{K\\sigma_2\\sigma_3+{\\color{brick}K^{\\prime}\\sigma_1\\sigma_3}}\\\\ {\\color{brick}K^{\\prime}}&=\\tfrac12\\ln\\cosh(2K)\\end{aligned}",
+    "width": 13.1,
+    "height": 2.944
+  },
+  "restore": {
+    "tex": "p(\\boldsymbol{\\sigma})=p(\\sigma_1,\\sigma_2,\\sigma_3)\\,p(\\sigma_4\\mid\\sigma_1,\\sigma_2,\\sigma_3)",
+    "width": 15.748,
+    "height": 1.0
+  },
+  "span": {
+    "tex": "R(\\pi)=\\max_{\\{x,y\\}\\in\\mathcal B}\\bigl|\\pi(x)-\\pi(y)\\bigr|",
+    "width": 12.076,
+    "height": 1.738
+  },
+  "short": {
+    "tex": "r=2<R(\\pi)=3",
+    "width": 7.557,
+    "height": 1.0
+  },
+  "enough": {
+    "tex": "r=2=R(\\pi)",
+    "width": 5.667,
+    "height": 1.0
+  },
+  "log": {
+    "tex": "\\log q(\\boldsymbol{\\sigma})=\\sum_{t=1}^{N}\\log q_t(\\sigma_t\\mid\\boldsymbol{\\sigma}_{W_t})",
+    "width": 12.901,
+    "height": 2.903
+  },
+  "past": {
+    "tex": "P_t=\\{x:\\exists\\,y\\sim x,\\ \\pi(x)<t\\leq\\pi(y)\\}",
+    "width": 15.443,
+    "height": 1.0
+  },
+  "width": {
+    "tex": "R(\\pi)=\\max_{t:\\,P_t\\ne\\varnothing}\\!\\Bigl[t-\\min_{x\\in P_t}\\pi(x)\\Bigr]",
+    "width": 12.277,
+    "height": 1.952
+  },
+  "threshold": {
+    "tex": "p\\in\\mathcal Q_r(\\pi)\\quad\\Longleftrightarrow\\quad {\\color{brick}r\\geq R(\\pi)}",
+    "width": 12.652,
+    "height": 1.0
+  },
+  "q10-up": {
+    "tex": "q_{10}(\\sigma_{10}\\mid\\sigma_3,\\ldots,\\sigma_9)\\qquad {\\color{brick}e^{+K\\sigma_{10}}}",
+    "width": 13.45,
+    "height": 1.141
+  },
+  "q10-down": {
+    "tex": "q_{10}(\\sigma_{10}\\mid\\sigma_3,\\ldots,\\sigma_9)\\qquad {\\color{brick}e^{-K\\sigma_{10}}}",
+    "width": 13.461,
+    "height": 1.141
+  },
+  "sufficient": {
+    "tex": "t-\\pi(x)\\leq\\pi(y)-\\pi(x)\\leq R(\\pi)",
+    "width": 13.32,
+    "height": 1.0
+  },
+  "minimum": {
+    "tex": "\\min_{\\pi}R(\\pi)=2L-1\\qquad(L\\geq3)",
+    "width": 13.379,
+    "height": 1.357
+  },
+  "odds": {
+    "tex": "C_{FJ}(b)=\\frac14\\ln\\frac{q(+,+\\mid b)\\,q(-,-\\mid b)}{q(+,-\\mid b)\\,q(-,+\\mid b)}",
+    "width": 15.616,
+    "height": 2.362
+  },
+  "ess": {
+    "tex": "\\mathrm{ESS}=\\frac{\\bigl(\\sum_i\\omega_i\\bigr)^2}{n\\sum_i\\omega_i^2},\\qquad\\omega_i=\\frac{e^{-\\beta H(\\boldsymbol{\\sigma}^{(i)})}}{q_\\theta(\\boldsymbol{\\sigma}^{(i)}\\mid\\beta)}",
+    "width": 16.87,
+    "height": 2.8
+  },
+  "volume": {
+    "tex": "R_{\\mathrm{raster}}=L^2(L-1)\\sim L^3",
+    "width": 10.793,
+    "height": 1.128
+  },
+  "area": {
+    "tex": "R_{\\mathrm{KR}}=O(L^2)=O(N^{2/3})",
+    "width": 10.962,
+    "height": 1.188
+  },
+  "rank-1-1": {
+    "tex": "\\pi(1)=1",
+    "width": 3.609,
+    "height": 1.0
+  },
+  "rank-1-2": {
+    "tex": "\\pi(1)=2",
+    "width": 3.639,
+    "height": 1.0
+  },
+  "rank-1-3": {
+    "tex": "\\pi(1)=3",
+    "width": 3.647,
+    "height": 1.0
+  },
+  "rank-1-4": {
+    "tex": "\\pi(1)=4",
+    "width": 3.661,
+    "height": 1.0
+  },
+  "rank-2-1": {
+    "tex": "\\pi(2)=1",
+    "width": 3.609,
+    "height": 1.0
+  },
+  "rank-2-2": {
+    "tex": "\\pi(2)=2",
+    "width": 3.639,
+    "height": 1.0
+  },
+  "rank-2-3": {
+    "tex": "\\pi(2)=3",
+    "width": 3.647,
+    "height": 1.0
+  },
+  "rank-2-4": {
+    "tex": "\\pi(2)=4",
+    "width": 3.661,
+    "height": 1.0
+  },
+  "rank-3-1": {
+    "tex": "\\pi(3)=1",
+    "width": 3.609,
+    "height": 1.0
+  },
+  "rank-3-2": {
+    "tex": "\\pi(3)=2",
+    "width": 3.639,
+    "height": 1.0
+  },
+  "rank-3-3": {
+    "tex": "\\pi(3)=3",
+    "width": 3.647,
+    "height": 1.0
+  },
+  "rank-3-4": {
+    "tex": "\\pi(3)=4",
+    "width": 3.661,
+    "height": 1.0
+  },
+  "rank-4-1": {
+    "tex": "\\pi(4)=1",
+    "width": 3.609,
+    "height": 1.0
+  },
+  "rank-4-2": {
+    "tex": "\\pi(4)=2",
+    "width": 3.639,
+    "height": 1.0
+  },
+  "rank-4-3": {
+    "tex": "\\pi(4)=3",
+    "width": 3.647,
+    "height": 1.0
+  },
+  "rank-4-4": {
+    "tex": "\\pi(4)=4",
+    "width": 3.661,
+    "height": 1.0
+  },
+  "map-1234-1": {
+    "tex": "t=\\pi(1)=1\\quad\\Longleftrightarrow\\quad x_1=1",
+    "width": 12.549,
+    "height": 1.0
+  },
+  "factor-1234-1": {
+    "tex": "t=\\pi(1)=1\\colon\\quad p(\\sigma_1)",
+    "width": 9.311,
+    "height": 1.0
+  },
+  "map-1234-2": {
+    "tex": "t=\\pi(2)=2\\quad\\Longleftrightarrow\\quad x_2=2",
+    "width": 12.579,
+    "height": 1.0
+  },
+  "factor-1234-2": {
+    "tex": "t=\\pi(2)=2\\colon\\quad p(\\sigma_2\\mid \\sigma_1)",
+    "width": 11.165,
+    "height": 1.0
+  },
+  "map-1234-3": {
+    "tex": "t=\\pi(3)=3\\quad\\Longleftrightarrow\\quad x_3=3",
+    "width": 12.587,
+    "height": 1.0
+  },
+  "factor-1234-3": {
+    "tex": "t=\\pi(3)=3\\colon\\quad p(\\sigma_3\\mid \\sigma_1,\\sigma_2)",
+    "width": 12.629,
+    "height": 1.0
+  },
+  "map-1234-4": {
+    "tex": "t=\\pi(4)=4\\quad\\Longleftrightarrow\\quad x_4=4",
+    "width": 12.601,
+    "height": 1.0
+  },
+  "factor-1234-4": {
+    "tex": "t=\\pi(4)=4\\colon\\quad p(\\sigma_4\\mid \\sigma_1,\\sigma_2,\\sigma_3)",
+    "width": 14.093,
+    "height": 1.0
+  },
+  "map-1423-1": {
+    "tex": "t=\\pi(1)=1\\quad\\Longleftrightarrow\\quad x_1=1",
+    "width": 12.549,
+    "height": 1.0
+  },
+  "factor-1423-1": {
+    "tex": "t=\\pi(1)=1\\colon\\quad p(\\sigma_1)",
+    "width": 9.311,
+    "height": 1.0
+  },
+  "map-1423-2": {
+    "tex": "t=\\pi(4)=2\\quad\\Longleftrightarrow\\quad x_2=4",
+    "width": 12.601,
+    "height": 1.0
+  },
+  "factor-1423-2": {
+    "tex": "t=\\pi(4)=2\\colon\\quad p(\\sigma_4\\mid \\sigma_1)",
+    "width": 11.165,
+    "height": 1.0
+  },
+  "map-1423-3": {
+    "tex": "t=\\pi(2)=3\\quad\\Longleftrightarrow\\quad x_3=2",
+    "width": 12.579,
+    "height": 1.0
+  },
+  "factor-1423-3": {
+    "tex": "t=\\pi(2)=3\\colon\\quad p(\\sigma_2\\mid \\sigma_1,\\sigma_4)",
+    "width": 12.629,
+    "height": 1.0
+  },
+  "map-1423-4": {
+    "tex": "t=\\pi(3)=4\\quad\\Longleftrightarrow\\quad x_4=3",
+    "width": 12.587,
+    "height": 1.0
+  },
+  "factor-1423-4": {
+    "tex": "t=\\pi(3)=4\\colon\\quad p(\\sigma_3\\mid \\sigma_1,\\sigma_4,\\sigma_2)",
+    "width": 14.093,
+    "height": 1.0
+  }
+}

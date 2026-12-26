@@ -1,0 +1,7 @@
+<section id="{{ .Get 0 }}" class="chapter">
+  <div class="story">
+    <div class="eyebrow">{{ printf "%02d" (int (.Get 1)) }} <b></b> {{ .Get 2 }}</div>
+    {{ .Page.RenderString (dict "display" "block") .Inner }}
+  </div>
+  <div class="instrument"><div data-lab="{{ .Get 0 }}"></div></div>
+</section>

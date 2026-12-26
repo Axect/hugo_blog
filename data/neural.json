@@ -1,0 +1,1952 @@
+{
+  "intro": {
+    "page": 1,
+    "region": [
+      51.0,
+      426.67,
+      251.08,
+      23.33
+    ],
+    "marks": [
+      [
+        92.51,
+        427.89,
+        299.08,
+        437.85
+      ],
+      [
+        54.0,
+        439.35,
+        193.16,
+        449.31
+      ]
+    ],
+    "text": "Autoregressive neural samplers build this representation one spin at a time,"
+  },
+  "self": {
+    "page": 6,
+    "region": [
+      51.0,
+      444.67,
+      251.08,
+      24.33
+    ],
+    "marks": [
+      [
+        63.96,
+        447.04,
+        299.07,
+        457.0
+      ],
+      [
+        54.0,
+        458.5,
+        251.55,
+        468.46
+      ]
+    ],
+    "text": "The sampler is trained without target samples, from the Hamiltonian and its own samples alone,"
+  },
+  "free": {
+    "page": 20,
+    "region": [
+      51.0,
+      342.0,
+      251.08,
+      36.67
+    ],
+    "marks": [
+      [
+        244.09,
+        342.74,
+        299.08,
+        352.7
+      ],
+      [
+        54.0,
+        354.2,
+        299.07,
+        364.16
+      ],
+      [
+        54.0,
+        365.65,
+        97.44,
+        375.62
+      ]
+    ],
+    "text": "The training criterion is the dimensionless variational free energy of the model"
+  },
+  "reverse": {
+    "page": 20,
+    "region": [
+      51.0,
+      405.33,
+      251.08,
+      39.33
+    ],
+    "marks": [
+      [
+        248.45,
+        408.64,
+        299.07,
+        418.6
+      ],
+      [
+        54.0,
+        420.1,
+        299.08,
+        430.06
+      ],
+      [
+        54.0,
+        431.55,
+        267.89,
+        441.52
+      ]
+    ],
+    "text": "The dimensionless free energy of the target is − ln Z β , and the difference between the two is the reverse KL divergence"
+  },
+  "joint": {
+    "page": 20,
+    "region": [
+      51.0,
+      471.67,
+      251.08,
+      24.67
+    ],
+    "marks": [
+      [
+        63.96,
+        474.58,
+        299.08,
+        484.54
+      ],
+      [
+        54.0,
+        486.03,
+        191.45,
+        496.0
+      ]
+    ],
+    "text": "A single temperature-conditioned model is trained jointly at several temperatures"
+  },
+  "row": {
+    "page": 4,
+    "region": [
+      314.01,
+      402.67,
+      251.08,
+      34.33
+    ],
+    "marks": [
+      [
+        460.56,
+        403.78,
+        562.1,
+        413.74
+      ],
+      [
+        317.01,
+        415.24,
+        562.09,
+        425.2
+      ],
+      [
+        317.01,
+        426.69,
+        450.25,
+        436.66
+      ]
+    ],
+    "text": "Label the elements of a cycle of length m by 1, . . . , m and visit them alternately on the two sides of element 1,"
+  },
+  "klbound": {
+    "page": 15,
+    "region": [
+      314.01,
+      436.67,
+      251.08,
+      25.0
+    ],
+    "marks": [
+      [
+        410.42,
+        437.46,
+        562.09,
+        447.42
+      ],
+      [
+        317.01,
+        448.92,
+        562.08,
+        458.88
+      ]
+    ],
+    "text": "No model with reach r can bring its KL divergence from the target below this positive value."
+  },
+  "diagonal": {
+    "page": 19,
+    "region": [
+      314.01,
+      527.33,
+      251.08,
+      35.0
+    ],
+    "marks": [
+      [
+        483.25,
+        528.67,
+        562.09,
+        538.63
+      ],
+      [
+        317.01,
+        540.13,
+        562.09,
+        550.09
+      ],
+      [
+        317.02,
+        551.59,
+        441.92,
+        561.55
+      ]
+    ],
+    "text": "In diagonal order, F–J and G–K have equal spans of 219 − 28 = 191 and 227 − 36 = 191, respectively."
+  },
+  "coupling": {
+    "page": 8,
+    "region": [
+      51.0,
+      701.67,
+      251.08,
+      25.0
+    ],
+    "marks": [
+      [
+        231.18,
+        702.63,
+        299.09,
+        712.6
+      ],
+      [
+        54.0,
+        714.09,
+        299.08,
+        724.05
+      ]
+    ],
+    "text": "and divide by 4 so that the result can be compared directly with coupling"
+  },
+  "ranges": {
+    "page": 7,
+    "region": [
+      314.01,
+      574.0,
+      251.08,
+      47.0
+    ],
+    "marks": [
+      [
+        492.86,
+        575.96,
+        562.09,
+        585.93
+      ],
+      [
+        317.01,
+        587.42,
+        562.09,
+        597.38
+      ],
+      [
+        317.01,
+        598.88,
+        562.09,
+        608.84
+      ],
+      [
+        317.01,
+        610.33,
+        441.25,
+        620.3
+      ]
+    ],
+    "text": "the deviation in each of the five observables lies within the corresponding range of the 51 models at or above the threshold on the same target (Appendix E.6)."
+  },
+  "measuredkl": {
+    "page": 12,
+    "region": [
+      51.0,
+      388.33,
+      251.08,
+      35.0
+    ],
+    "marks": [
+      [
+        134.88,
+        389.73,
+        299.08,
+        399.69
+      ],
+      [
+        54.0,
+        401.19,
+        299.07,
+        411.15
+      ],
+      [
+        54.0,
+        412.64,
+        182.99,
+        422.61
+      ]
+    ],
+    "text": "There the ESS and the estimated reverse KL divergence are 0.910 and 0.045 for seed 125 and 0.909 and 0.046 for seed 137."
+  },
+  "susceptibility": {
+    "page": 13,
+    "region": [
+      51.0,
+      145.67,
+      251.08,
+      23.0
+    ],
+    "marks": [
+      [
+        130.54,
+        146.66,
+        299.08,
+        156.63
+      ],
+      [
+        54.0,
+        158.12,
+        225.38,
+        168.08
+      ]
+    ],
+    "text": "agree with the Wolff values within 1.3 combined standard errors at every size."
+  },
+  "magnet": {
+    "page": 2,
+    "region": [
+      314.01,
+      505.0,
+      251.07,
+      22.67
+    ],
+    "marks": [
+      [
+        477.95,
+        506.4,
+        562.09,
+        516.36
+      ],
+      [
+        317.01,
+        517.86,
+        536.58,
+        527.82
+      ]
+    ],
+    "text": "Each spin σ x takes values in a finite set with at least two elements."
+  },
+  "pi": {
+    "page": 2,
+    "region": [
+      314.01,
+      701.33,
+      251.08,
+      25.67
+    ],
+    "marks": [
+      [
+        326.98,
+        702.64,
+        562.09,
+        712.6
+      ],
+      [
+        317.01,
+        714.09,
+        461.96,
+        724.05
+      ]
+    ],
+    "text": "An autoregressive model fixes a generation order π and produces the spins one at a time."
+  },
+  "pastfuture": {
+    "page": 3,
+    "region": [
+      51.0,
+      516.67,
+      251.07,
+      26.0
+    ],
+    "marks": [
+      [
+        117.44,
+        519.65,
+        299.07,
+        529.61
+      ],
+      [
+        54.0,
+        531.1,
+        176.51,
+        541.07
+      ]
+    ],
+    "text": "At step t, sites before t form the past and sites after t form the future."
+  },
+  "spatial": {
+    "page": 3,
+    "region": [
+      51.0,
+      557.33,
+      251.08,
+      23.0
+    ],
+    "marks": [
+      [
+        94.05,
+        558.28,
+        299.08,
+        568.24
+      ],
+      [
+        54.0,
+        569.74,
+        272.95,
+        579.7
+      ]
+    ],
+    "text": "A sequential conditional differs from the spatial conditional, in which all other spins are fixed."
+  },
+  "sequential": {
+    "page": 3,
+    "region": [
+      314.01,
+      51.67,
+      242.65,
+      15.33
+    ],
+    "marks": [
+      [
+        317.01,
+        54.56,
+        550.4,
+        64.53
+      ]
+    ],
+    "text": "fixes only the past σ 1 , σ 2 and sums over the future σ 4"
+  },
+  "induced": {
+    "page": 3,
+    "region": [
+      314.01,
+      141.67,
+      251.08,
+      36.0
+    ],
+    "marks": [
+      [
+        326.98,
+        144.53,
+        562.09,
+        154.49
+      ],
+      [
+        317.01,
+        155.98,
+        562.09,
+        165.95
+      ],
+      [
+        317.01,
+        167.44,
+        532.91,
+        177.4
+      ]
+    ],
+    "text": "Summing over the future spin σ 4 is a real-space decimation that creates an effective coupling K ′ between σ 1 and σ 3 absent from the original Hamiltonian."
+  },
+  "cancel": {
+    "page": 3,
+    "region": [
+      314.01,
+      223.33,
+      251.08,
+      35.0
+    ],
+    "marks": [
+      [
+        367.72,
+        224.72,
+        562.09,
+        234.69
+      ],
+      [
+        317.01,
+        236.18,
+        562.09,
+        246.14
+      ],
+      [
+        317.01,
+        247.64,
+        455.42,
+        257.6
+      ]
+    ],
+    "text": "reappears as the denominator of its conditional probability, canceling the induced coupling in the product of the two conditionals."
+  },
+  "panelA": {
+    "page": 3,
+    "region": [
+      51.0,
+      302.67,
+      251.08,
+      21.0
+    ],
+    "marks": [
+      [
+        136.96,
+        303.87,
+        299.08,
+        312.84
+      ],
+      [
+        54.0,
+        314.33,
+        246.33,
+        323.3
+      ]
+    ],
+    "text": "drops out of the left spatial conditional but remains in the right sequential conditional"
+  },
+  "panelB": {
+    "page": 3,
+    "region": [
+      51.0,
+      355.0,
+      251.08,
+      21.33
+    ],
+    "marks": [
+      [
+        150.36,
+        356.18,
+        299.07,
+        365.14
+      ],
+      [
+        54.0,
+        366.64,
+        283.23,
+        375.6
+      ]
+    ],
+    "text": "The window covers σ 2 , σ 3 but misses σ 1 , the endpoint of the bond of span R(π) = 3 (orange)."
+  },
+  "panelC": {
+    "page": 3,
+    "region": [
+      51.0,
+      376.0,
+      251.08,
+      23.33
+    ],
+    "marks": [
+      [
+        54.0,
+        377.1,
+        299.07,
+        386.06
+      ],
+      [
+        54.0,
+        387.56,
+        215.17,
+        396.53
+      ]
+    ],
+    "text": "In the folded order, R(π) = 2, and σ 1 , outside the window, is bonded only to spins already generated."
+  },
+  "ringorder": {
+    "page": 4,
+    "region": [
+      51.0,
+      541.0,
+      251.08,
+      34.67
+    ],
+    "marks": [
+      [
+        63.96,
+        542.24,
+        299.08,
+        552.2
+      ],
+      [
+        54.0,
+        553.69,
+        74.77,
+        563.65
+      ]
+    ],
+    "text": "At the last step of Fig. 1(b) there is no future to sum over,"
+  },
+  "ringfold": {
+    "page": 4,
+    "region": [
+      51.0,
+      209.0,
+      251.08,
+      46.0
+    ],
+    "marks": [
+      [
+        246.44,
+        209.98,
+        299.08,
+        219.94
+      ],
+      [
+        54.0,
+        221.44,
+        299.08,
+        231.4
+      ],
+      [
+        54.0,
+        232.9,
+        299.08,
+        242.86
+      ],
+      [
+        54.0,
+        244.35,
+        199.53,
+        254.32
+      ]
+    ],
+    "text": "In Fig. 1(c), when the last spin σ 3 is generated, σ 1 lies outside the window of r = 2. However, the bonds of σ 1 go only to the already generated σ 2 and σ 4 ,"
+  },
+  "effective": {
+    "page": 3,
+    "region": [
+      314.01,
+      398.33,
+      251.08,
+      46.0
+    ],
+    "marks": [
+      [
+        453.18,
+        399.53,
+        562.09,
+        409.49
+      ],
+      [
+        317.01,
+        410.98,
+        562.08,
+        420.95
+      ],
+      [
+        317.01,
+        422.44,
+        562.09,
+        432.4
+      ],
+      [
+        317.01,
+        433.9,
+        395.77,
+        443.86
+      ]
+    ],
+    "text": "On a general lattice, too, only past spins bonded to the current or a future spin can remain in the conditional. We call the set of all such spins the effective past."
+  },
+  "screen": {
+    "page": 3,
+    "region": [
+      314.01,
+      432.67,
+      251.08,
+      23.67
+    ],
+    "marks": [
+      [
+        403.27,
+        433.9,
+        562.09,
+        443.86
+      ],
+      [
+        317.01,
+        445.36,
+        418.16,
+        455.32
+      ]
+    ],
+    "text": "Conditioning on these spins screens out the rest of the past"
+  },
+  "count": {
+    "page": 5,
+    "region": [
+      51.0,
+      363.67,
+      251.08,
+      35.0
+    ],
+    "marks": [
+      [
+        63.96,
+        365.33,
+        299.08,
+        375.29
+      ],
+      [
+        54.0,
+        376.79,
+        299.08,
+        386.75
+      ],
+      [
+        54.0,
+        388.24,
+        250.45,
+        398.21
+      ]
+    ],
+    "text": "The size of the effective past alone does not determine the required reach. A contiguous window must extend back to the earliest spin in the effective past."
+  },
+  "width": {
+    "page": 5,
+    "region": [
+      51.0,
+      398.33,
+      251.08,
+      57.67
+    ],
+    "marks": [
+      [
+        208.55,
+        399.7,
+        299.08,
+        409.66
+      ],
+      [
+        54.0,
+        411.16,
+        299.08,
+        421.12
+      ],
+      [
+        54.0,
+        422.61,
+        299.07,
+        432.58
+      ],
+      [
+        54.0,
+        434.07,
+        299.08,
+        444.03
+      ],
+      [
+        54.0,
+        445.53,
+        78.38,
+        455.49
+      ]
+    ],
+    "text": "the maximum size of the effective past is 32 spins for both raster and folded-row orders, yet their required reaches are 240 and 32, respectively. Folded-shell order reduces both quantities to 31."
+  },
+  "longest": {
+    "page": 4,
+    "region": [
+      51.0,
+      392.0,
+      251.08,
+      23.33
+    ],
+    "marks": [
+      [
+        244.01,
+        393.29,
+        299.08,
+        403.26
+      ],
+      [
+        54.0,
+        404.75,
+        225.93,
+        414.71
+      ]
+    ],
+    "text": "Such cancellation is impossible for a longest bond."
+  },
+  "sufficient": {
+    "page": 4,
+    "region": [
+      51.0,
+      197.33,
+      251.08,
+      23.67
+    ],
+    "marks": [
+      [
+        193.57,
+        198.52,
+        299.08,
+        208.49
+      ],
+      [
+        54.0,
+        209.98,
+        242.02,
+        219.94
+      ]
+    ],
+    "text": "The effective past therefore lies within the most recent R(π) steps. In Fig. 1(c),"
+  },
+  "temp": {
+    "page": 4,
+    "region": [
+      51.0,
+      609.0,
+      251.08,
+      24.0
+    ],
+    "marks": [
+      [
+        63.96,
+        610.98,
+        299.07,
+        620.94
+      ],
+      [
+        54.0,
+        622.43,
+        145.39,
+        632.4
+      ]
+    ],
+    "text": "The threshold is set by interaction geometry, not by thermal correlations."
+  },
+  "reach": {
+    "page": 3,
+    "region": [
+      314.01,
+      633.33,
+      251.08,
+      46.33
+    ],
+    "marks": [
+      [
+        489.61,
+        634.66,
+        562.09,
+        644.62
+      ],
+      [
+        317.01,
+        646.12,
+        562.08,
+        656.08
+      ],
+      [
+        317.01,
+        657.58,
+        562.09,
+        667.54
+      ],
+      [
+        317.01,
+        669.03,
+        342.74,
+        678.99
+      ]
+    ],
+    "text": "Each conditional is a normalized probability distribution that can depend only on spins within the last r positions of the generation chain."
+  },
+  "short": {
+    "page": 4,
+    "region": [
+      314.01,
+      122.33,
+      251.08,
+      23.67
+    ],
+    "marks": [
+      [
+        348.4,
+        123.79,
+        562.09,
+        133.75
+      ],
+      [
+        317.02,
+        135.25,
+        482.78,
+        145.21
+      ]
+    ],
+    "text": "For r < R(π), a distributional error remains that training cannot remove (Appendix B)."
+  },
+  "enough": {
+    "page": 4,
+    "region": [
+      314.01,
+      134.0,
+      251.08,
+      36.67
+    ],
+    "marks": [
+      [
+        485.64,
+        135.25,
+        562.09,
+        145.21
+      ],
+      [
+        317.02,
+        146.7,
+        562.09,
+        156.67
+      ],
+      [
+        317.02,
+        158.16,
+        484.96,
+        168.12
+      ]
+    ],
+    "text": "For r ≥ R(π), the representational capacity of a particular network and the success of training are not guaranteed."
+  },
+  "law": {
+    "page": 4,
+    "region": [
+      51.0,
+      99.0,
+      251.07,
+      27.0
+    ],
+    "marks": [
+      [
+        54.0,
+        100.39,
+        299.07,
+        110.36
+      ],
+      [
+        54.0,
+        111.85,
+        268.25,
+        121.81
+      ]
+    ],
+    "text": "target (1) can be represented exactly as a product of conditionals with reach r if and only if r ≥ R(π)."
+  },
+  "assume": {
+    "page": 4,
+    "region": [
+      51.0,
+      51.67,
+      251.07,
+      36.33
+    ],
+    "marks": [
+      [
+        233.31,
+        54.57,
+        299.07,
+        64.53
+      ],
+      [
+        54.0,
+        66.02,
+        299.07,
+        75.98
+      ],
+      [
+        54.0,
+        77.48,
+        272.22,
+        87.44
+      ]
+    ],
+    "text": "a finite lattice, let the Hamiltonian be finite on every configuration, and let no bond term be a sum of two single-spin terms."
+  },
+  "open": {
+    "page": 4,
+    "region": [
+      314.01,
+      276.0,
+      251.08,
+      23.33
+    ],
+    "marks": [
+      [
+        479.57,
+        277.27,
+        562.09,
+        287.23
+      ],
+      [
+        317.02,
+        288.72,
+        535.02,
+        298.69
+      ]
+    ],
+    "text": "With open boundaries, the vertical bonds have the longest span, L."
+  },
+  "periodic": {
+    "page": 4,
+    "region": [
+      314.01,
+      288.0,
+      251.08,
+      46.0
+    ],
+    "marks": [
+      [
+        539.68,
+        288.72,
+        562.09,
+        298.69
+      ],
+      [
+        317.02,
+        300.18,
+        562.09,
+        310.14
+      ],
+      [
+        317.02,
+        311.64,
+        562.09,
+        321.6
+      ],
+      [
+        317.02,
+        323.1,
+        562.09,
+        333.06
+      ]
+    ],
+    "text": "With boundaries periodic in both directions (periodic boundaries below), bonds joining the first and last rows are added, and their span L(L − 1) becomes the threshold."
+  },
+  "order": {
+    "page": 4,
+    "region": [
+      314.01,
+      355.67,
+      251.08,
+      24.33
+    ],
+    "marks": [
+      [
+        326.98,
+        357.95,
+        562.09,
+        367.91
+      ],
+      [
+        317.01,
+        369.41,
+        438.77,
+        379.37
+      ]
+    ],
+    "text": "Changing only the order, with the target unchanged, also changes the threshold."
+  },
+  "fold": {
+    "page": 13,
+    "region": [
+      314.01,
+      111.67,
+      251.08,
+      24.33
+    ],
+    "marks": [
+      [
+        326.98,
+        113.62,
+        562.09,
+        123.58
+      ],
+      [
+        317.01,
+        125.07,
+        562.09,
+        135.04
+      ]
+    ],
+    "text": "On periodic square lattices, folded-shell order lowers the raster threshold L(L − 1) to the minimum 2L − 1."
+  },
+  "distance": {
+    "page": 17,
+    "region": [
+      314.01,
+      188.0,
+      251.09,
+      35.0
+    ],
+    "marks": [
+      [
+        317.01,
+        189.32,
+        562.09,
+        199.28
+      ],
+      [
+        317.01,
+        200.78,
+        562.09,
+        210.74
+      ],
+      [
+        317.01,
+        212.23,
+        370.14,
+        222.19
+      ]
+    ],
+    "text": "row and column displacement (i, j) measured from the nearest periodic image of the base site (minimum-image convention)."
+  },
+  "sort": {
+    "page": 17,
+    "region": [
+      314.01,
+      268.67,
+      251.09,
+      35.33
+    ],
+    "marks": [
+      [
+        326.98,
+        270.51,
+        562.09,
+        280.47
+      ],
+      [
+        317.01,
+        281.96,
+        562.1,
+        291.93
+      ],
+      [
+        317.01,
+        293.42,
+        464.57,
+        303.38
+      ]
+    ],
+    "text": "The lattice distance to the base site is d = |i|+|j|. The folded-shell order π fs lists the displacements in ascending lexicographic order of (d, −i, −j)."
+  },
+  "right": {
+    "page": 17,
+    "region": [
+      314.01,
+      315.33,
+      251.09,
+      23.0
+    ],
+    "marks": [
+      [
+        369.94,
+        316.34,
+        562.09,
+        326.3
+      ],
+      [
+        317.02,
+        327.79,
+        521.63,
+        337.76
+      ]
+    ],
+    "text": "within a shell visits rows of larger i first, and within a row visits the site with j > 0 first."
+  },
+  "optimal": {
+    "page": 17,
+    "region": [
+      314.01,
+      598.67,
+      251.08,
+      25.33
+    ],
+    "marks": [
+      [
+        317.01,
+        600.03,
+        562.09,
+        609.99
+      ],
+      [
+        317.01,
+        611.49,
+        369.75,
+        621.45
+      ]
+    ],
+    "text": "folded-shell order satisfies R(π fs ) = 2L − 1 for every integer L ≥ 3."
+  },
+  "bias": {
+    "page": 7,
+    "region": [
+      314.01,
+      632.0,
+      251.08,
+      34.33
+    ],
+    "marks": [
+      [
+        406.73,
+        633.25,
+        562.09,
+        643.21
+      ],
+      [
+        317.01,
+        644.7,
+        562.09,
+        654.67
+      ],
+      [
+        317.01,
+        656.16,
+        410.49,
+        666.12
+      ]
+    ],
+    "text": "We use the term hidden bias for an error in the interaction structure that goes unnoticed in standard observables."
+  },
+  "lost": {
+    "page": 8,
+    "region": [
+      314.01,
+      541.67,
+      251.08,
+      34.0
+    ],
+    "marks": [
+      [
+        326.98,
+        542.24,
+        562.09,
+        552.2
+      ],
+      [
+        317.01,
+        553.69,
+        562.08,
+        563.66
+      ],
+      [
+        317.01,
+        565.15,
+        562.09,
+        575.11
+      ]
+    ],
+    "text": "In the r = R − 1 models of Fig. 6, the conditional interactions of the target bonds of span R become zero. There are two such bonds for diagonal and one for snake."
+  },
+  "retained": {
+    "page": 8,
+    "region": [
+      314.01,
+      632.67,
+      251.08,
+      34.67
+    ],
+    "marks": [
+      [
+        348.46,
+        633.89,
+        562.09,
+        643.86
+      ],
+      [
+        317.01,
+        645.35,
+        562.09,
+        655.31
+      ],
+      [
+        317.01,
+        656.81,
+        544.25,
+        666.77
+      ]
+    ],
+    "text": "In the r = R models, by contrast, the mean conditional interaction and the target value differ by at most 0.01K for every pair of free spins in the same block."
+  },
+  "detour": {
+    "page": 10,
+    "region": [
+      51.0,
+      678.33,
+      251.08,
+      34.67
+    ],
+    "marks": [
+      [
+        194.5,
+        679.72,
+        299.07,
+        689.68
+      ],
+      [
+        54.0,
+        691.18,
+        299.08,
+        701.14
+      ],
+      [
+        54.0,
+        702.63,
+        82.55,
+        712.6
+      ]
+    ],
+    "text": "The induced interaction therefore helps sustain correlations across both missing bonds."
+  },
+  "volume": {
+    "page": 11,
+    "region": [
+      314.01,
+      608.33,
+      251.08,
+      35.67
+    ],
+    "marks": [
+      [
+        326.98,
+        610.98,
+        562.09,
+        620.94
+      ],
+      [
+        317.01,
+        622.44,
+        562.09,
+        632.4
+      ],
+      [
+        317.01,
+        633.89,
+        352.09,
+        643.86
+      ]
+    ],
+    "text": "For the raster order on the periodic L 3 lattice, the threshold L 2 (L − 1) grows in proportion to N = L 3 at large L,"
+  },
+  "area": {
+    "page": 11,
+    "region": [
+      314.01,
+      643.67,
+      251.08,
+      46.67
+    ],
+    "marks": [
+      [
+        422.85,
+        645.35,
+        562.09,
+        655.31
+      ],
+      [
+        317.02,
+        656.81,
+        562.09,
+        666.77
+      ],
+      [
+        317.02,
+        668.26,
+        473.17,
+        678.23
+      ]
+    ],
+    "text": "On cubic lattices with even side length, the Karakhanyan-Riordan order attains the minimum threshold O(L 2 ) = O(N 2/3 )"
+  },
+  "numbers": {
+    "page": 11,
+    "region": [
+      314.01,
+      690.0,
+      251.08,
+      23.33
+    ],
+    "marks": [
+      [
+        375.59,
+        691.18,
+        562.09,
+        701.14
+      ],
+      [
+        317.01,
+        702.64,
+        460.21,
+        712.6
+      ]
+    ],
+    "text": "The threshold falls from 448 to 96 at L = 8 and from 1,584 to 217 at L = 12,"
+  },
+  "train": {
+    "page": 12,
+    "region": [
+      51.0,
+      343.0,
+      251.08,
+      34.67
+    ],
+    "marks": [
+      [
+        152.65,
+        343.9,
+        299.08,
+        353.87
+      ],
+      [
+        54.0,
+        355.36,
+        299.07,
+        365.32
+      ],
+      [
+        54.0,
+        366.82,
+        115.14,
+        376.78
+      ]
+    ],
+    "text": "Their ESS is at least 0.9 at all 11 evaluation inverse temperatures in the training range 0.1 ≤ β ≤ 0.5"
+  },
+  "end": {
+    "page": 13,
+    "region": [
+      51.0,
+      436.67,
+      251.08,
+      57.67
+    ],
+    "marks": [
+      [
+        87.02,
+        437.8,
+        299.08,
+        447.76
+      ],
+      [
+        54.0,
+        449.25,
+        299.08,
+        459.22
+      ],
+      [
+        54.0,
+        460.71,
+        299.07,
+        470.67
+      ],
+      [
+        54.0,
+        472.17,
+        299.07,
+        482.13
+      ],
+      [
+        54.0,
+        483.63,
+        99.69,
+        493.59
+      ]
+    ],
+    "text": "For finite-state systems with only finite on-site terms and finite irreducible pair interactions, conditioning on the r most recent spins permits exact representation of the Boltzmann distribution if and only if r ≥ R(π)."
+  },
+  "cost": {
+    "page": 2,
+    "region": [
+      314.01,
+      51.67,
+      251.08,
+      59.33
+    ],
+    "marks": [
+      [
+        528.89,
+        54.56,
+        562.09,
+        64.53
+      ],
+      [
+        317.01,
+        66.02,
+        562.09,
+        75.98
+      ],
+      [
+        317.01,
+        77.48,
+        562.09,
+        87.44
+      ],
+      [
+        317.01,
+        88.93,
+        562.09,
+        98.9
+      ],
+      [
+        317.01,
+        100.39,
+        518.64,
+        110.35
+      ]
+    ],
+    "text": "For untrained single-layer models at L = 128 with the reach set to each order’s threshold, folded-shell reduces sampling time by a factor of 15 and peak allocated memory during sampling by a factor of 34 relative to raster."
+  },
+  "speed": {
+    "page": 27,
+    "region": [
+      51.0,
+      425.67,
+      251.09,
+      34.67
+    ],
+    "marks": [
+      [
+        203.55,
+        426.77,
+        299.08,
+        436.74
+      ],
+      [
+        54.0,
+        438.23,
+        299.07,
+        448.19
+      ],
+      [
+        54.0,
+        449.69,
+        93.86,
+        459.65
+      ]
+    ],
+    "text": "The time ratio of the two orders is 1.4 at L = 16, 5.2 at L = 64, and 15 at L = 128."
+  },
+  "epoch": {
+    "page": 27,
+    "region": [
+      51.0,
+      655.33,
+      251.09,
+      35.33
+    ],
+    "marks": [
+      [
+        101.75,
+        656.81,
+        299.08,
+        666.77
+      ],
+      [
+        54.0,
+        668.26,
+        299.08,
+        678.23
+      ],
+      [
+        54.0,
+        679.72,
+        73.37,
+        689.68
+      ]
+    ],
+    "text": "They are 5.2 s and 4.2 s at L = 16 (a factor of 1.25) and 40.9 s and 16.1 s at L = 32 (a factor of 2.5)."
+  },
+  "span": {
+    "page": 3,
+    "region": [
+      314.01,
+      610.33,
+      251.08,
+      23.33
+    ],
+    "marks": [
+      [
+        317.01,
+        611.36,
+        562.09,
+        621.32
+      ],
+      [
+        317.01,
+        622.81,
+        400.33,
+        632.78
+      ]
+    ],
+    "text": "Two sites that are neighbors on the lattice can lie far apart on the chain."
+  },
+  "limit": {
+    "page": 2,
+    "region": [
+      314.01,
+      376.33,
+      251.09,
+      23.33
+    ],
+    "marks": [
+      [
+        317.01,
+        377.48,
+        562.08,
+        387.44
+      ],
+      [
+        317.01,
+        388.94,
+        562.09,
+        398.9
+      ]
+    ],
+    "text": "The reach must extend to the earlier-generated endpoint of the bond that the generation order stretches furthest."
+  },
+  "group": {
+    "page": 4,
+    "region": [
+      314.01,
+      632.33,
+      251.08,
+      46.33
+    ],
+    "marks": [
+      [
+        444.08,
+        633.89,
+        562.08,
+        643.85
+      ],
+      [
+        317.01,
+        645.35,
+        540.8,
+        655.31
+      ]
+    ],
+    "text": "It groups the sites at equal lattice distance from a base site into distance shells, generates the shells from the nearest outward, and folds each shell."
+  },
+  "outward": {
+    "page": 4,
+    "region": [
+      314.01,
+      632.33,
+      251.08,
+      46.33
+    ],
+    "marks": [
+      [
+        543.83,
+        645.35,
+        562.09,
+        655.31
+      ],
+      [
+        317.01,
+        656.8,
+        498.73,
+        666.77
+      ]
+    ],
+    "text": "It groups the sites at equal lattice distance from a base site into distance shells, generates the shells from the nearest outward, and folds each shell."
+  },
+  "folding": {
+    "page": 4,
+    "region": [
+      314.01,
+      632.33,
+      251.08,
+      46.33
+    ],
+    "marks": [
+      [
+        501.48,
+        656.8,
+        562.09,
+        666.77
+      ],
+      [
+        317.01,
+        668.26,
+        339.2,
+        678.22
+      ]
+    ],
+    "text": "It groups the sites at equal lattice distance from a base site into distance shells, generates the shells from the nearest outward, and folds each shell."
+  },
+  "hidden": {
+    "page": 13,
+    "region": [
+      51.0,
+      505.33,
+      251.08,
+      34.0
+    ],
+    "marks": [
+      [
+        167.28,
+        506.54,
+        299.08,
+        516.5
+      ],
+      [
+        54.0,
+        518.0,
+        299.07,
+        527.96
+      ],
+      [
+        54.0,
+        529.45,
+        239.71,
+        539.42
+      ]
+    ],
+    "text": "Below it, every bond spanning more than r steps loses its direct coupling, yet standard observables can miss this structural error."
+  },
+  "accuracy": {
+    "page": 13,
+    "region": [
+      314.01,
+      655.0,
+      251.08,
+      12.33
+    ],
+    "marks": [
+      [
+        326.98,
+        656.81,
+        503.06,
+        666.77
+      ]
+    ],
+    "text": "What reach suffices at finite accuracy?"
+  },
+  "oldest": {
+    "page": 2,
+    "region": [
+      51.0,
+      689.67,
+      251.08,
+      37.0
+    ],
+    "marks": [
+      [
+        255.56,
+        691.18,
+        299.07,
+        701.14
+      ],
+      [
+        54.0,
+        702.63,
+        299.07,
+        712.6
+      ],
+      [
+        54.0,
+        714.09,
+        189.35,
+        724.05
+      ]
+    ],
+    "text": "a contiguous window must reach the earliest generated spin still bonded to an ungenerated one."
+  },
+  "probe": {
+    "page": 2,
+    "region": [
+      51.0,
+      447.67,
+      251.08,
+      46.0
+    ],
+    "marks": [
+      [
+        192.97,
+        448.96,
+        299.08,
+        458.92
+      ],
+      [
+        54.0,
+        460.42,
+        299.08,
+        470.38
+      ],
+      [
+        54.0,
+        471.87,
+        299.08,
+        481.84
+      ],
+      [
+        54.0,
+        483.33,
+        150.45,
+        493.29
+      ]
+    ],
+    "text": "Mixed differences of the model log probability measure the conditional interactions directly and yield a target-bond presence test without reference samples."
+  },
+  "exponents": {
+    "page": 13,
+    "region": [
+      51.0,
+      318.0,
+      251.08,
+      34.67
+    ],
+    "marks": [
+      [
+        239.55,
+        318.96,
+        299.08,
+        328.92
+      ],
+      [
+        54.0,
+        330.42,
+        299.07,
+        340.38
+      ],
+      [
+        54.0,
+        341.87,
+        244.66,
+        351.84
+      ]
+    ],
+    "text": "All four effective exponent estimates agree with their Wolff counterparts within 1.5 combined standard errors."
+  },
+  "correction": {
+    "page": 13,
+    "region": [
+      51.0,
+      157.33,
+      251.08,
+      45.67
+    ],
+    "marks": [
+      [
+        229.85,
+        158.12,
+        299.08,
+        168.08
+      ],
+      [
+        54.0,
+        169.58,
+        299.08,
+        179.54
+      ],
+      [
+        54.0,
+        181.03,
+        299.07,
+        191.0
+      ],
+      [
+        54.0,
+        192.49,
+        193.43,
+        202.45
+      ]
+    ],
+    "text": "Without importance weights, the L = 12 samples overestimate χ relative to Wolff by 1.4 to 2.1% at these five grid points, so the weights are needed at this size."
+  },
+  "exceptions": {
+    "page": 13,
+    "region": [
+      51.0,
+      574.33,
+      251.08,
+      46.33
+    ],
+    "marks": [
+      [
+        122.78,
+        575.72,
+        299.08,
+        585.69
+      ],
+      [
+        54.0,
+        587.18,
+        299.07,
+        597.14
+      ],
+      [
+        54.0,
+        598.64,
+        299.08,
+        608.6
+      ],
+      [
+        54.0,
+        610.09,
+        153.96,
+        620.06
+      ]
+    ],
+    "text": "In two of six trained models (ESS 0.88 and 0.95), deviations in all five standard observables fell within the respective ranges of models at or above threshold on the same target."
+  },
+  "intervention": {
+    "page": 13,
+    "region": [
+      51.0,
+      666.67,
+      251.08,
+      46.33
+    ],
+    "marks": [
+      [
+        288.01,
+        667.82,
+        299.08,
+        677.78
+      ],
+      [
+        54.0,
+        679.28,
+        299.07,
+        689.24
+      ],
+      [
+        54.0,
+        690.73,
+        299.08,
+        700.7
+      ],
+      [
+        54.0,
+        702.19,
+        203.88,
+        712.15
+      ]
+    ],
+    "text": "At criticality, reweighting trained models to remove all terms coupling one induced pair reduced correlations across two missing bonds by about 0.07 each."
+  }
+}
