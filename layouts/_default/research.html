@@ -16,26 +16,7 @@
     <div id="publications" class="tab-content active">
       <div class="card-list academic-cards">
         {{ range $pubs }}
-        <div class="card" onclick="this.querySelector('.card-expand').classList.toggle('open')">
-          <div class="card-top">
-            <div class="title">{{ .title }}</div>
-            <div class="year">{{ .year }}</div>
-          </div>
-          <div class="journal">{{ .journal }}</div>
-          <div class="authors">{{ partial "authors.html" . }}</div>
-          <div class="tags">
-            {{ range .tags }}<span class="tag">{{ . }}</span>{{ end }}
-          </div>
-          <div class="card-expand">
-            {{ with .abstract }}<p><strong>Abstract:</strong> {{ . }}</p>{{ end }}
-            {{ with .bibtex }}<div class="bibtex">{{ . }}</div>{{ end }}
-            <div class="links">
-              {{ with .doi }}<a href="https://doi.org/{{ . }}" target="_blank">DOI</a>{{ end }}
-              {{ with .arxiv }}<a href="https://arxiv.org/abs/{{ . }}" target="_blank">arXiv</a>{{ end }}
-              {{ with .code }}<a href="{{ . }}" target="_blank">Code</a>{{ end }}
-            </div>
-          </div>
-        </div>
+        {{ partial "publication-card.html" (dict "pub" . "page" $) }}
         {{ end }}
       </div>
       <div class="footnote"><sup>*</sup> Co-first authors</div>

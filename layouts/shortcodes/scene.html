@@ -1,0 +1,12 @@
+{{- $id := .Get "id" -}}
+{{- if or (not (findRE `^[a-z0-9][a-z0-9-]*$` $id)) (eq $id "cover") (eq $id "paper") (not (.Get "title")) -}}
+  {{- errorf "%s: scene needs a title and a slug id (cover and paper are reserved)" .Position -}}
+{{- end -}}
+{{- $key := printf "scene:%s" $id -}}
+{{- if .Page.Store.Get $key }}{{ errorf "%s: duplicate scene %q" .Position $id }}{{ end -}}
+{{- .Page.Store.Set $key true -}}
+<section class="scene" data-scene-id="{{ $id }}" data-step-label="{{ .Get "action" }}">
+  <h2>{{ .Get "title" }}</h2>
+  <p>{{ .Get "prompt" }}</p>
+  <div class="scene-panel instrument">{{ .Page.RenderString (dict "display" "block") .Inner }}</div>
+</section>

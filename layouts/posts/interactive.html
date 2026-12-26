@@ -1,0 +1,95 @@
+{{- $ko := eq .Lang "kr" -}}
+{{- $lab := .Params.experience -}}
+{{- $author := .Params.author | default hugo.Data.profile.name -}}
+{{- $arxiv := .Params.arxiv | default "" | string -}}
+{{- $pub := dict -}}
+{{- with $arxiv }}{{ range first 1 (where hugo.Data.publications "arxiv" .) }}{{ $pub = . }}{{ end }}{{ end -}}
+<!doctype html>
+<html lang="{{ if $ko }}ko{{ else }}en{{ end }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ .Title }} | Axect</title>
+  <meta name="description" content="{{ .Description }}">
+  <meta name="author" content="{{ $author }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ if eq .Lang "kr" }}ko{{ else }}en{{ end }}" href="{{ .Permalink }}">{{ end }}
+  <meta property="og:title" content="{{ .Title }}">
+  <meta property="og:type" content="article">
+  <meta property="og:description" content="{{ .Description }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  {{ $cover := "images/og-default.png" | absURL }}
+  {{ with .Params.images }}{{ $cover = index . 0 | absURL }}{{ end }}
+  <meta property="og:image" content="{{ $cover }}">
+  <meta property="og:image:alt" content="{{ .Title }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ .Title }}">
+  <meta name="twitter:description" content="{{ .Description }}">
+  <meta name="twitter:image" content="{{ $cover }}">
+  <meta name="twitter:image:alt" content="{{ .Title }}">
+  <link rel="preload" href="/interactive/fonts/hand.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/interactive/fonts/type.woff2" as="font" type="font/woff2" crossorigin>
+  {{ if $ko }}<link rel="preload" href="/interactive/fonts/hand-kr.woff2" as="font" type="font/woff2" crossorigin>{{ end }}
+  {{ range $id, $dataset := .Params.datasets }}
+    {{ if not (isset hugo.Data $dataset) }}{{ errorf "%s: missing dataset %q" $.File.Path $dataset }}{{ end }}
+    {{ printf `<script type="application/json" id="%s">%s</script>` ($id | htmlEscape) (index hugo.Data $dataset | jsonify) | safeHTML }}
+  {{ end }}
+  {{ $directories := slice "interactive" }}
+  {{ $entry := "/interactive/scenes.js" }}
+  {{ with $lab }}
+    {{ if not (findRE `^[a-z0-9][a-z0-9-]*$` .) }}{{ errorf "Invalid experience folder: %q" . }}{{ end }}
+    {{ $directories = $directories | append . }}
+    {{ $entry = printf "/%s/essay.js" . }}
+  {{ end }}
+  {{ $modules := dict }}
+  {{ range $folder := $directories }}
+    {{ range readDir (printf "static/%s" $folder) }}
+      {{ if or (hasSuffix .Name ".css") (hasSuffix .Name ".js") }}
+        {{ $path := printf "%s/%s" $folder .Name }}
+        {{ $asset := resources.FromString $path (readFile (printf "static/%s" $path)) | fingerprint }}
+        {{ if hasSuffix .Name ".css" }}
+          <link rel="stylesheet" href="{{ $asset.RelPermalink }}">
+        {{ else }}
+          {{ $modules = merge $modules (dict (printf "/%s" $path) $asset.RelPermalink) }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+  {{ if not (isset $modules $entry) }}{{ errorf "%s: missing module %s" .File.Path $entry }}{{ end }}
+  {{ printf `<script type="importmap">%s</script>` (dict "imports" $modules | jsonify) | safeHTML }}
+  <script type="module" src="{{ index $modules $entry }}"></script>
+</head>
+<body id="top" data-experience="{{ $lab }}" data-paper="{{ with $arxiv }}{{ . }}{{ $.Params.version }}{{ end }}">
+  <header><nav>
+    <a class="brand" href="{{ "posts/" | relLangURL }}">Axect<span>.</span></a>
+    <span class="navtopic">{{ .Params.topic | default .Title }}</span>
+    {{ with $arxiv }}<a class="paperlink" href="https://arxiv.org/abs/{{ . }}">arXiv ↗</a>{{ end }}
+    {{ range .Translations }}<a class="lang" href="{{ .RelPermalink }}" lang="{{ if $ko }}en{{ else }}ko{{ end }}">{{ if $ko }}English{{ else }}한국어{{ end }}</a>{{ end }}
+  </nav></header>
+  <main>
+    <div class="cover" id="cover"><div class="cover-inner">
+      <div class="lead">
+        <div class="eyebrow">{{ .Params.kicker | default (cond $ko "인터랙티브 글" "Interactive essay") }}</div>
+        <h1>{{ with .Params.headline }}{{ . | safeHTML }}{{ else }}{{ .Title }}{{ end }}</h1>
+        <p>{{ .Description }}</p>
+        <div class="by">{{ $author }} <span>·</span> {{ .Date.Format "2006.01.02" }}</div>
+        <a class="start" href="#reading">{{ if $ko }}강의 시작{{ else }}Start the lesson{{ end }} →</a>
+      </div>
+      <figure class="hero">{{ if not $lab }}{{ with .Params.images }}<img class="sketch" src="{{ index . 0 | relURL }}" alt="">{{ end }}{{ end }}</figure>
+    </div></div>
+    <noscript>{{ if $ko }}실험을 조작하려면 자바스크립트를 켜 주세요. 본문은 그대로 읽을 수 있습니다.{{ else }}Enable JavaScript for the experiments. The text is readable without it.{{ end }}</noscript>
+    <article id="reading">{{ .Content }}</article>
+    {{ if and (not $lab) (not (.HasShortcode "scene")) }}{{ errorf "%s: interactive posts require a scene shortcode or an experience module" .File.Path }}{{ end }}
+  </main>
+  {{ with $arxiv }}
+  <footer id="references"><div>
+    <div class="eyebrow">{{ if $ko }}연구 논문{{ else }}The paper{{ end }}</div>
+    <h2><a href="https://arxiv.org/abs/{{ . }}">{{ $pub.title | default (printf "arXiv:%s" .) }} ↗</a></h2>
+    {{ with $pub.authors }}<p>{{ delimit . ", " }}</p>{{ end }}
+    <a href="https://arxiv.org/pdf/{{ . }}">arXiv:{{ . }} · PDF ↗</a>
+    {{ with $.Params.code | default $pub.code }} · <a href="{{ . }}">Code ↗</a>{{ end }}
+    · <a href="#cover/1">{{ if $ko }}처음으로{{ else }}Back to top{{ end }} ↑</a>
+  </div></footer>
+  {{ end }}
+</body>
+</html>

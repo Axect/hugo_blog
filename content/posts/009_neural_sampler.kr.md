@@ -1,7 +1,19 @@
 ---
 title: "AI는 얼마나 기억해야 할까?"
 slug: neural-sampler
-layout: neural
+layout: interactive
+arxiv: "2612.40083"
+version: v1
+experience: neural
+preview: neural
+images: ["/neural/share-kr.png"]
+topic: "물리학 노트 · 신경망 샘플러"
+kicker: "논문 한 편, 칠판 하나"
+headline: "AI는 얼마나<br><em>기억해야</em> 할까?"
+datasets:
+  paper-data: neural
+  sample-data: lecture_samples
+  math-data: lecture_math
 date: 2026-12-25T09:00:00+08:00
 description: "작은 자석 두 개가 바로 옆에 있습니다. 그런데 AI는 왜 두 번째 자석에 도착하기도 전에 첫 번째를 잊어버릴까요?"
 tags: [physics, machine learning]

@@ -1,0 +1,9 @@
+{{- $ko := eq .Lang "kr" -}}
+{{- $code := .Params.code -}}
+{{- with .Params.arxiv -}}
+  <a href="https://arxiv.org/abs/{{ . }}">{{ if $ko }}논문{{ else }}Paper{{ end }} ↗</a>
+  {{- range first 1 (where hugo.Data.publications "arxiv" (string .)) -}}
+    {{- $code = $code | default .code -}}
+  {{- end -}}
+{{- end -}}
+{{- with $code }}<a href="{{ . }}">{{ if $ko }}코드{{ else }}Code{{ end }} ↗</a>{{ end -}}

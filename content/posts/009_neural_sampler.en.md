@@ -1,7 +1,19 @@
 ---
 title: "How much does AI need to remember?"
 slug: neural-sampler
-layout: neural
+layout: interactive
+arxiv: "2612.40083"
+version: v1
+experience: neural
+preview: neural
+images: ["/neural/share-en.png"]
+topic: "Physics notes · Neural samplers"
+kicker: "One paper, one blackboard"
+headline: "How much<br>does AI need<br>to <em>remember?</em>"
+datasets:
+  paper-data: neural
+  sample-data: lecture_samples
+  math-data: lecture_math
 date: 2026-12-25T09:00:00+08:00
 description: "Two tiny magnets sit side by side. How can an AI forget one before it reaches the other?"
 tags: [physics, machine learning]

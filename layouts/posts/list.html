@@ -1,0 +1,56 @@
+{{ define "main" }}
+  {{ $ko := eq .Lang "kr" }}
+  {{ $posts := .RegularPagesRecursive.ByDate.Reverse }}
+  {{ $interactive := len (where $posts "Layout" "interactive") }}
+  {{ $writing := sub (len $posts) $interactive }}
+  <main class="blog-index">
+    <header class="blog-head">
+      <h1>Blog</h1>
+      {{ if and $interactive $writing }}
+        <fieldset class="blog-filter">
+          <legend>{{ if $ko }}글 형식{{ else }}Post format{{ end }}</legend>
+          {{ range slice (slice "all" (cond $ko "전체" "All") (len $posts)) (slice "interactive" (cond $ko "인터랙티브" "Interactive") $interactive) (slice "writing" (cond $ko "일반 글" "Writing") $writing) }}
+          <label><input type="radio" name="format" value="{{ index . 0 }}" {{ if eq (index . 0) "all" }}checked{{ end }}><span>{{ index . 1 }} <small>{{ index . 2 }}</small></span></label>
+          {{ end }}
+        </fieldset>
+      {{ end }}
+    </header>
+    {{ with .Content }}<div class="blog-intro">{{ . }}</div>{{ end }}
+    {{ range $posts.GroupByDate "2006" }}
+      <section class="blog-year">
+        <h2>{{ .Key }}</h2>
+        <div class="blog-entries">
+        {{ range .Pages }}
+          {{ $lab := eq .Layout "interactive" }}
+          {{ $post := . }}
+          <article class="blog-entry {{ if $lab }}is-interactive{{ else }}is-writing{{ end }}">
+            <div class="entry-details">
+              <div class="entry-meta">
+                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format (cond $ko "01.02" "Jan 2") }}</time>
+                {{ if $lab }}<span class="entry-kind">{{ if $ko }}인터랙티브{{ else }}Interactive{{ end }}</span>{{ end }}
+              </div>
+              <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+              {{ with .Description }}<p>{{ . }}</p>{{ end }}
+              {{ if $lab }}
+                <nav aria-label="{{ .Title }}">
+                  <a class="entry-open" href="{{ .RelPermalink }}">{{ if $ko }}체험하기{{ else }}Explore{{ end }} →</a>
+                  {{ partial "post-resources.html" . }}
+                </nav>
+              {{ else }}
+                {{ with .Params.tags }}<span class="entry-topic">{{ index . 0 | humanize }}</span>{{ end }}
+              {{ end }}
+            </div>
+            {{ if $lab }}
+              {{ with .Params.preview }}
+                {{ partial (printf "previews/%s.html" .) $ko }}
+              {{ else }}
+                {{ with .Params.images }}<a href="{{ $post.RelPermalink }}" class="entry-image" aria-label="{{ $post.Title }}"><img loading="lazy" src="{{ index . 0 | relURL }}" alt=""></a>{{ end }}
+              {{ end }}
+            {{ end }}
+          </article>
+        {{ end }}
+        </div>
+      </section>
+    {{ else }}<p>{{ if $ko }}아직 공개한 글이 없습니다.{{ else }}No published posts yet.{{ end }}</p>{{ end }}
+  </main>
+{{ end }}

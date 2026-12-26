@@ -1,3 +1,6 @@
+{{ if and .IsSection (eq .Section "posts") }}
+  {{ with resources.Get "css/blog.css" | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+{{ end }}
 <!-- Hahmlet Font -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

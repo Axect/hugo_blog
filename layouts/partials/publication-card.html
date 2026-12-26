@@ -1,0 +1,56 @@
+{{- /*
+  Publication card shared by the homepage and the research page.
+  Context: dict "pub" (a publications.yaml entry), "page" (the current page).
+  Published current-language posts with `layout: interactive` and a matching
+  `arxiv` frontmatter value get an always-visible Explore link.
+*/ -}}
+{{- $pub := .pub -}}
+{{- $page := .page -}}
+{{- $kr := eq $page.Lang "kr" -}}
+{{- $explores := slice -}}
+{{- with $pub.arxiv -}}
+  {{- $id := . | string | strings.TrimSpace -}}
+  {{- if $id -}}
+    {{- range $p := where (where $page.Site.RegularPages "Section" "posts") "Layout" "interactive" -}}
+      {{- with $p.Params.arxiv -}}
+        {{- if eq (. | string | strings.TrimSpace) $id -}}
+          {{- $explores = $explores | append $p -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<div class="card" onclick="if (event.target.closest('a')) return; this.querySelector('.card-expand').classList.toggle('open')">
+  <div class="card-top">
+    <div class="title">{{ $pub.title }}</div>
+    <div class="year">{{ $pub.year }}</div>
+  </div>
+  <div class="journal">{{ $pub.journal }}</div>
+  <div class="authors">{{ partial "authors.html" $pub }}</div>
+  <div class="tags">
+    {{ range $pub.tags }}<span class="tag">{{ . }}</span>{{ end }}
+  </div>
+  {{- with $explores }}
+  {{- $label := cond $kr "체험하기" "Explore" }}
+  {{- $multi := gt (len .) 1 }}
+  <div class="pub-explore{{ if $multi }} pub-explore-multi{{ end }}">
+    {{- range sort . "Date" }}
+    {{- $aria := printf (cond $kr "%s: %s (인터랙티브 글)" "%s: %s (interactive article)") $label .LinkTitle }}
+    <a class="pub-explore-link" href="{{ .RelPermalink }}" aria-label="{{ $aria }}" title="{{ .LinkTitle }}">
+      <span class="pub-explore-label">{{ $label }}</span>
+      {{- if $multi }}<span class="pub-explore-title">{{ .LinkTitle }}</span>{{ end -}}
+      <span class="pub-explore-arrow" aria-hidden="true">&rarr;</span>
+    </a>
+    {{- end }}
+  </div>
+  {{- end }}
+  <div class="card-expand">
+    {{ with $pub.abstract }}<p><strong>Abstract:</strong> {{ . }}</p>{{ end }}
+    {{ with $pub.bibtex }}<div class="bibtex">{{ . }}</div>{{ end }}
+    <div class="links">
+      {{ with $pub.doi }}<a href="https://doi.org/{{ . }}" target="_blank" rel="noopener">DOI</a>{{ end }}
+      {{ with $pub.arxiv }}<a href="https://arxiv.org/abs/{{ . }}" target="_blank" rel="noopener">arXiv</a>{{ end }}
+      {{ with $pub.code }}<a href="{{ . }}" target="_blank" rel="noopener">Code</a>{{ end }}
+    </div>
+  </div>
+</div>

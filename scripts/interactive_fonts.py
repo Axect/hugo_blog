@@ -6,14 +6,14 @@ from fontTools import subset
 from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / 'static/neural/fonts'
+OUT = ROOT / 'static/interactive/fonts'
 TTF = Path('/usr/share/fonts/TTF')
 CHALK = Path.home() / '.local/share/fonts/chalk'
 
 
 def build():
-    corpus = ''.join(p.read_text() for pattern in ('content/posts/009*.md', 'layouts/posts/neural.html',
-                     'static/neural/*.js', 'static/neural/*.css') for p in ROOT.glob(pattern))
+    corpus = ''.join(p.read_text() for pattern in ('content/posts/**/*.md', 'layouts/posts/interactive.html',
+                     'static/*/*.js', 'static/*/*.css') for p in ROOT.glob(pattern))
     korean = {ord(c) for c in corpus if 0xac00 <= ord(c) <= 0xd7a3}
     latin = set(range(32, 127)) | {ord(c) for c in corpus if ord(c) < 0x3000} | set(map(ord, 'Σᴄ⅕≈▶'))
     faces = [('hand', CHALK / 'Kalam-Regular.ttf', latin),
@@ -22,7 +22,7 @@ def build():
              ('type-strong', TTF / 'Pretendard-SemiBold.ttf', korean | latin),
              ('digits', TTF / 'JetBrainsMono-Medium.ttf', latin)]
     notices = []
-    scratch = Path.home() / 'ai_tmp/neural-fonts'
+    scratch = Path.home() / 'ai_tmp/interactive-fonts'
     scratch.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=scratch) as folder:
         for name, path, chars in faces:
