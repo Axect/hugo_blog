@@ -27,6 +27,7 @@ EQUATIONS = {
     'enough': r'r=2=R(\pi)',
     'log': r'\log q(\boldsymbol{\sigma})=\sum_{t=1}^{N}\log q_t(\sigma_t\mid\boldsymbol{\sigma}_{W_t})',
     'past': r'P_t=\{x:\exists\,y\sim x,\ \pi(x)<t\leq\pi(y)\}',
+    'screening': r'p(\sigma_{x_t}\mid\sigma_{x_1},\ldots,\sigma_{x_{t-1}})=p(\sigma_{x_t}\mid\boldsymbol{\sigma}_{P_t})',
     'width': r'R(\pi)=\max_{t:\,P_t\ne\varnothing}\!\Bigl[t-\min_{x\in P_t}\pi(x)\Bigr]',
     'threshold': r'p\in\mathcal Q_r(\pi)\quad\Longleftrightarrow\quad {\color{brick}r\geq R(\pi)}',
     'q10-up': r'q_{10}(\sigma_{10}\mid\sigma_3,\ldots,\sigma_9)\qquad {\color{brick}e^{+K\sigma_{10}}}',

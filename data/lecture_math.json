@@ -109,6 +109,11 @@
     "width": 15.443,
     "height": 1.0
   },
+  "screening": {
+    "tex": "p(\\sigma_{x_t}\\mid\\sigma_{x_1},\\ldots,\\sigma_{x_{t-1}})=p(\\sigma_{x_t}\\mid\\boldsymbol{\\sigma}_{P_t})",
+    "width": 15.897,
+    "height": 1.005
+  },
   "width": {
     "tex": "R(\\pi)=\\max_{t:\\,P_t\\ne\\varnothing}\\!\\Bigl[t-\\min_{x\\in P_t}\\pi(x)\\Bigr]",
     "width": 12.277,
